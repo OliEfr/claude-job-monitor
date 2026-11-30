@@ -100,3 +100,29 @@ Not recorded (lower fit):
 - Meta AI Agents for Autonomous Laboratories and Computational Mechanics
 - NVIDIA Cross-Disciplinary Vision Science
 - Flexion Robotics / Mimic (Zurich) intern listings. These were seen only on aggregators, and their ATS was blocked or rate-limited.
+
+## 2026-11-30 (weekly run)
+1 new row recorded:
+- NVIDIA (1): Software Engineering Intern, Simulation Technology - Summer 2027, Santa Clara (Warp/Newton physics simulation for robotics; BS/MS/PhD, posted 2026-11-25).
+
+Sources:
+- NVIDIA, Boston Dynamics, GM, Disney, Intel and ABB Workday APIs (NVIDIA "intern robotics" paginated through all 151 results).
+- Lever (tri, field-ai), Greenhouse (intrinsicrobotics, figureai, skildai-careers, agilityrobotics, thealleninstitute) and Ashby (physicalintelligence, generalist, dyna-robotics, 1x) APIs.
+- Meta careers sitemap, plus the JSON-LD of all 1,379 job pages.
+- amazon.jobs search.json (6 queries), Google careers search, Bosch SmartRecruiters API.
+- merl.com internship openings and usa.honda-ri.com/intern-positions.
+- phd-intern-board.github.io/api/jobs.json (167 jobs; no new robotics interns, only Waymo AV roles).
+- Web search (Disney Research, Sony AI, Ai2, other companies).
+
+Manual notes: no new notes since 2026-10-27. Rechecked the Meta positions from that note: Policy Learning for Robotics and Multimodal Learning for Robotics are still live. All 17 `open` Meta rows are still in the sitemap.
+
+Closed / changed:
+- NVIDIA Software Engineering Intern, Physics Simulation (Zurich, JR2029066): Workday API now returns 403 and the job is not in search. Marked `closed`.
+- Honda Test-Time Adaptation for Embodied Agents: the original URL returns 404, but the P26INT-16 re-post (URL suffix `-1`) is still listed. URL updated, kept `open`.
+- All other open non-Meta rows returned HTTP 200.
+
+Archive notes: the NVIDIA Workday page is a JS shell, so the .html holds the page shell plus the description from the Workday cxs API; the .md was built from the API. No 404s on new postings.
+
+No new relevant postings: Meta (only new: PyTorch On-Device intern), Intrinsic (no interns), TRI (no new robotics interns), Amazon, Google/DeepMind (no new intern pipelines since 2026-11-16), Microsoft Research (board feed: only systems/biology interns), Ai2 (AI for Science / Neuroscience / Climate / Open Ecosystem), Physical Intelligence, Generalist AI, Dyna, Skild AI, Figure (engineering interns only), Agility, 1X, FieldAI, Boston Dynamics (manufacturing/mechanical co-ops), GM, Disney Research, Sony AI (careers page is JS-only; web search found nothing new), MERL (no new robotics numbers), Honda RI (no P26INT numbers above 31), Bosch.
+
+Not recorded (lower fit): NVIDIA Reinforcement Learning Intern (China, autonomous driving), NVIDIA Research Intern World Models and Synthetic Data for Autonomous Driving, GM AI Researcher (AV) Internship PhD (Israel), Waymo 2027 PhD interns (autonomous driving), Mistral AI Physics Models intern (Paris).
