@@ -126,3 +126,57 @@ Archive notes: the NVIDIA Workday page is a JS shell, so the .html holds the pag
 No new relevant postings: Meta (only new: PyTorch On-Device intern), Intrinsic (no interns), TRI (no new robotics interns), Amazon, Google/DeepMind (no new intern pipelines since 2026-11-16), Microsoft Research (board feed: only systems/biology interns), Ai2 (AI for Science / Neuroscience / Climate / Open Ecosystem), Physical Intelligence, Generalist AI, Dyna, Skild AI, Figure (engineering interns only), Agility, 1X, FieldAI, Boston Dynamics (manufacturing/mechanical co-ops), GM, Disney Research, Sony AI (careers page is JS-only; web search found nothing new), MERL (no new robotics numbers), Honda RI (no P26INT numbers above 31), Bosch.
 
 Not recorded (lower fit): NVIDIA Reinforcement Learning Intern (China, autonomous driving), NVIDIA Research Intern World Models and Synthetic Data for Autonomous Driving, GM AI Researcher (AV) Internship PhD (Israel), Waymo 2027 PhD interns (autonomous driving), Mistral AI Physics Models intern (Paris).
+
+## 2026-12-07 (weekly run)
+9 new rows recorded:
+- Meta Reality Labs Research (2, Redmond, both posted 2026-12-03): Agentic Robot Policy, and Robotics Sim-to-Real Learning.
+- TRI (2): Robotics Intern, Tactile Sensing (Cambridge). Robotics Intern, Mobile Manipulation (Los Altos). Mobile Manipulation is a software/reliability role and a weaker match.
+- MERL (2): OR0363 Human-Guided Robot Learning and Collaborative Interactions, and OR0364 VLA Policies for Real-World Robotic Manipulation.
+- Bosch Research (1): PhD Industrial Sabbatical on Embodiment-Aware Transfer of Human Skills to Robots, Renningen, DE. This is a PhD research internship starting Feb 2027. The German-language duplicate (744000163821279) was not recorded.
+- Microsoft Research (2): Research Intern, AI for Digital Fabrication (Redmond, posted 2026-12-03, weaker match). MSR Asia Tokyo Research Sciences Intern (Embodied AI / Robotics). The Tokyo role was posted ~2026-08 and missed earlier because the MS careers API was unavailable.
+
+Sources:
+- Lever (tri, field-ai), Greenhouse (intrinsicrobotics, figureai, skildai-careers, agilityrobotics, thealleninstitute, roboforce, locusrobotics) and Ashby (physicalintelligence, generalist, dyna-robotics, 1x) APIs.
+- NVIDIA Workday API ("intern robotics", all 152 results).
+- Meta careers sitemap, plus the JSON-LD of all 1,449 job pages.
+- amazon.jobs search.json (9 queries), Google careers search (33 intern listings, none mention robotics), Microsoft careers pcsx API (works again), Bosch SmartRecruiters API.
+- merl.com internship openings, usa.honda-ri.com/intern-positions.
+- phd-intern-board.github.io/api/jobs.json (190 jobs).
+- Web search (Sony AI, Disney Research, general).
+
+Not checked: the Boston Dynamics, GM, Disney, Intel and ABB Workday APIs, and the NVIDIA "research intern" query. Workday returned HTTP 429 (rate limit) on every try during this run.
+
+Manual notes: no new notes since 2026-10-27. Rechecked the Meta positions from that note:
+- Policy Learning for Robotics (2554989011673624) is now gone. It is not in the sitemap and its page has no JobPosting data. Marked `closed`.
+- Multimodal Learning for Robotics (1656954472496223) is still live.
+
+Closed:
+- Meta Policy Learning for Robotics (2554989011673624)
+- Meta FAIR World Model Foundations (1406585275871250)
+Neither is in the sitemap, and neither page has JobPosting data.
+
+All other open non-Meta, non-Workday rows returned HTTP 200.
+
+Archive notes:
+- TRI came from the Lever API.
+- Meta came from the JSON-LD on the /profile/job_details/ pages.
+- MERL .html files hold the clearcompany shell plus the merl.com openings-page section. The .md was built from that section.
+- Bosch came from the SmartRecruiters posting API.
+- Microsoft came from the pcsx position_details API plus the job page HTML.
+- No 404s.
+
+No new relevant postings: Intrinsic (no interns), Ai2 (only Robotics [already recorded], AI for Science / Neuroscience / Climate / Open Ecosystem), Physical Intelligence, Generalist AI, Dyna, Skild AI, Figure (engineering interns only), Agility, 1X, FieldAI, Amazon, Google/DeepMind, NVIDIA (only China/AV/hardware interns), Honda RI (no P26INT numbers above 31), Sony AI, Disney Research.
+
+Not recorded (lower fit):
+- TRI Robotics Intern, Research Transfer and Operations (robot log/tooling infrastructure)
+- TRI Seedling Foundry Human-Scale Mobility
+- TRI Automated Driving Pre-training and Interpretability
+- Bosch AI Research Intern, Pittsburgh (data curation/auto-labeling; embodied AI listed as one area)
+- Amazon SLAM / Computer Vision Intern, RIVR Zurich (BSc-level SDE)
+- Amazon Robotics System Admin Engineer Intern
+- NVIDIA Hardware Applications Engineering Intern, Physical AI
+- RoboForce ML Engineer Intern, AI & Robotics
+- Wayve Spatial AI / MEGA / FORGE interns (driving)
+- Waymo PhD interns (driving)
+- Meta AI Agents for Autonomous Laboratories
+- Physical Intelligence Mechatronics Intern
