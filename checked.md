@@ -180,3 +180,44 @@ Not recorded (lower fit):
 - Waymo PhD interns (driving)
 - Meta AI Agents for Autonomous Laboratories
 - Physical Intelligence Mechatronics Intern
+
+## 2026-12-14 (weekly run)
+3 new rows recorded:
+- NVIDIA (1): Research Intern, Robotics - 2027, Singapore (JR2031197, posted 2026-12-09). NVIDIA Research, agentic robotics, PhD.
+- MERL (1): OR0374 Robotic Manipulation and Control of Deformable Objects (Cambridge, MA). PhD, immediate start, flexible duration.
+- Meta Reality Labs Research (1): Soft Materials for Robotic Skins and Wearables (Redmond, posted 2026-12-08). Weaker match: materials-science focus.
+
+Sources:
+- Lever (tri, field-ai, rai), Greenhouse (intrinsicrobotics, figureai, skildai-careers, agilityrobotics, thealleninstitute, roboforce, locusrobotics, apptronik) and Ashby (physicalintelligence, generalist, dyna-robotics, 1x, applied) APIs.
+- NVIDIA Workday API ("intern robotics": pages at offsets 0, 40, 80 and 100 of 152 results; the other pages stayed rate-limited with HTTP 429).
+- Meta careers sitemap, plus the JSON-LD of all 1,470 job pages.
+- amazon.jobs search.json (9 queries), Google careers intern listings (first 3 pages, 50 listings, none robotics-specific), Microsoft careers pcsx API ("robotics intern", after several 429 retries), Bosch SmartRecruiters API.
+- merl.com internship openings, usa.honda-ri.com/intern-positions.
+- phd-intern-board.github.io/api/jobs.json (178 jobs).
+- Web search (Sony AI, Disney Research, Intrinsic, general).
+
+Not checked: the Boston Dynamics, GM, Disney, Intel and ABB Workday APIs. Workday returned HTTP 429 (rate limit) again.
+
+Manual notes: no new notes since 2026-10-27. Rechecked the Meta positions from that note: Multimodal Learning for Robotics (1656954472496223) is still live. All other `open` Meta rows except Sim-to-Real are still in the sitemap.
+
+Closed:
+- Meta Robotics Sim-to-Real Learning (2080894872740181): not in the sitemap, page has no JobPosting data.
+- TRI Robotics Intern, Human-Robot Interaction (11da7518): gone from the Lever board, API returns 404.
+- MERL OR0317 VLA Models for Robotic Manipulation and OR0362 Robot Learning: no longer on the MERL openings page.
+- Applied Intuition Research Intern x3 (World-Action Foundation Model, Reinforcement Learning, Robotic Hardware/Simulation/Data): job pages 404, and the Ashby board lists no intern roles at all.
+RAI Institute "Internship (Research team)" is still live; Lever now titles it just "Internship".
+
+Archive notes:
+- NVIDIA: the Workday page is a JS shell, so the .html holds the page shell plus the description from the Workday cxs API; the .md was built from the API.
+- Meta came from the JSON-LD on the /profile/job_details/ page.
+- MERL: the .html holds the clearcompany shell plus the merl.com openings-page section. The .md was built from that section.
+- No 404s on new postings.
+
+No new relevant postings: TRI (newest intern is HCAI HCI, not robotics), Intrinsic (no interns), Ai2 (only Robotics [already recorded], AI for Science, Climate, Open Ecosystem), Physical Intelligence, Generalist AI, Dyna, Skild AI, Figure (engineering interns only), Agility, Apptronik, 1X, FieldAI, Amazon, Google/DeepMind, Microsoft Research, Honda RI (no P26INT numbers above 31), Bosch, Sony AI, Disney Research.
+
+Not recorded (lower fit):
+- Meta Actuation Materials & Devices (materials/MEMS actuators)
+- Meta Exocentric-to-Egocentric Video Generation
+- MERL CI0371 Neuromorphic Computing
+- NVIDIA DLA / PVA Arch interns (Shanghai), Applied Research Intern (Yerevan)
+- Amazon Robotics System Admin Engineer Intern
